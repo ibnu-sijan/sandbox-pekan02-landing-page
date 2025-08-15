@@ -1,0 +1,26 @@
+[
+    {
+        "image": "/avatar01.png",
+        "name": "Agus Suyanto",
+        "role": "Pedagang Minyak Antar Benua",
+        "quote": "---"
+    },
+    {
+        "image": "/avatar02.png",
+        "name": "Candra Damar Yulianto",
+        "role": "Penjual Emas Batangan",
+        "quote": "---"
+    },
+    {
+        "image": "/avatar02.png",
+        "name": "Maman Suhendar",
+        "role": "Mekanik F1",
+        "quote": "---"
+    },
+    {
+        "image": "/avatar01.png",
+        "name": "Santi Rahayu Ningsih",
+        "role": "Atlit Terjun Bebas",
+        "quote": "---"
+    }
+]
